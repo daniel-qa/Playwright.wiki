@@ -53,7 +53,7 @@ npx playwright codegen https://www.google.com
 
 ## **用 VSCODE 開發 Playwright**
 
-* [在 VSCode 中設置 Playwright 項目](https://github.com/daniel-qa/AI-Testing/wiki/%E5%9C%A8-VSCode-%E4%B8%AD%E8%A8%AD%E7%BD%AE-Playwright-%E9%A0%85%E7%9B%AE)
+* [在 VSCode 中設置 Playwright 項目](https://github.com/daniel-qa/Playwright/wiki/%E5%9C%A8-VSCode-%E4%B8%AD%E8%A8%AD%E7%BD%AE-Playwright-%E9%A0%85%E7%9B%AE)
 
 * [用 VSCode 開發 Playwright](https://github.com/daniel-qa/AI-Testing/wiki/%E7%94%A8-VSCode-%E9%96%8B%E7%99%BC-Playwright)
 
