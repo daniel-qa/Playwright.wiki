@@ -59,6 +59,6 @@ npx playwright codegen https://www.google.com
 
 ***
 
-* [playwright 說明](https://github.com/daniel-qa/AI-Testing/wiki/Playwright_%E8%AA%AA%E6%98%8E)
+* [playwright 說明](https://github.com/daniel-qa/Playwright/wiki/Playwright_%E8%AA%AA%E6%98%8E)
 
 
