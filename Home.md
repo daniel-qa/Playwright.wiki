@@ -18,7 +18,7 @@ VSCODE 開發
 
 [#](https://azure.microsoft.com/zh-tw/products/playwright-testing)
 
-* [playwright 的測試框架](https://github.com/daniel-qa/AI-Testing/wiki/playwright-%E7%9A%84%E6%B8%AC%E8%A9%A6%E6%A1%86%E6%9E%B6)
+* [playwright 的測試框架](https://github.com/daniel-qa/Playwright/wiki/playwright-%E7%9A%84%E6%B8%AC%E8%A9%A6%E6%A1%86%E6%9E%B6)
 
 * **新增 palywright 專案**
 
