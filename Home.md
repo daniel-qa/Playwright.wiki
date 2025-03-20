@@ -1,5 +1,7 @@
 # Playwright
 
+[官網: playwright.tw](https://playwright.tw)
+
 手動模式
 
 測試框架
@@ -11,7 +13,11 @@ VSCODE 開發
 
 ***
 
-[官網: playwright.tw](https://playwright.tw)
+## [錄製](https://github.com/daniel-qa/Playwright/wiki/%E9%8C%84%E8%A3%BD)
+
+***
+
+
 
 [#](https://azure.microsoft.com/zh-tw/products/playwright-testing)
 
