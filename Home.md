@@ -29,7 +29,7 @@ VSCODE 開發
 npm init playwright
 ```
 ```
-npx playwright test    // 會執行 test 資料夾下的程式, npx playwright test --ui : UI 模式
+npx playwright test    // 會執行 test 資料夾下的程式,  --headed
 ```
 
 * **執行指令**
