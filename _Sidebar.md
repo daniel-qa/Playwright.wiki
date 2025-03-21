@@ -1,4 +1,6 @@
 
 * [常用指令](https://github.com/daniel-qa/Playwright/wiki/%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4)
 
+* [簡單範例](https://github.com/daniel-qa/Playwright/wiki/%E7%B0%A1%E5%96%AE%E7%AF%84%E4%BE%8B)
+
 * [VSCode 開發](https://github.com/daniel-qa/Playwright/wiki/VSCode-%E9%96%8B%E7%99%BC)
