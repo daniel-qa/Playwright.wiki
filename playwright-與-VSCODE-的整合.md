@@ -20,5 +20,5 @@ cd autotest
 * **建立單元測試的專案**
 
 ```
-donet new mstest
+dotnet new mstest
 ```
