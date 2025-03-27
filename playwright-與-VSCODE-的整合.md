@@ -28,3 +28,9 @@ dotnet new mstest
 ```
 dotnet add package Microsoft.Playwright
 ```
+
+* **建置專案**
+
+```
+dotnet build
+```
