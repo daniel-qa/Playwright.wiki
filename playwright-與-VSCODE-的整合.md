@@ -7,3 +7,9 @@
 ```
 dotnet tool install --global Microsoft.Playwright.CLI
 ```
+
+* 再建立一個 autotest 資料夾
+
+```
+md autotest
+```
