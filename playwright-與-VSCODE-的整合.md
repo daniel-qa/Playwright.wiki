@@ -22,3 +22,9 @@ cd autotest
 ```
 dotnet new mstest
 ```
+
+* **安裝 Playwright 套件**
+
+```
+dotnet add package Microsoft.Playwright
+```
