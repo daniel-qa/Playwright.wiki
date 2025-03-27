@@ -41,8 +41,9 @@ dotnet build
 playwright install
 ```
 
-* ** playwright codegen 錄製腳本**
+* **playwright codegen 錄製腳本**
 
 ```
 playwright codegen
 ```
+> 範例網頁: https://td-testplan.azurewebsites.net/
