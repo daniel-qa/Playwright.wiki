@@ -47,3 +47,9 @@ playwright install
 playwright codegen
 ```
 > 範例網頁: https://td-testplan.azurewebsites.net/
+
+* 打開 VSCODE 
+
+```
+code .
+```
