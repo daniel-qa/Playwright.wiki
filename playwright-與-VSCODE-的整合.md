@@ -34,3 +34,9 @@ dotnet add package Microsoft.Playwright
 ```
 dotnet build
 ```
+
+* **安裝 Browser**
+
+```
+playwright install
+```
