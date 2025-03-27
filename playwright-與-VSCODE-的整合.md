@@ -58,7 +58,7 @@ code .
 
   [Test1.cs](https://github.com/daniel-qa/Playwright/blob/main/code/Test1.cs)
 
-* 執行測試案例
+* 執行單元測試
 
 ```
 dotnet test
