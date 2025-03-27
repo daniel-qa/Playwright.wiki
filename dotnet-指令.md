@@ -11,3 +11,9 @@ dotnet --version
 ```
 dotnet tool list -g   
 ```
+
+* 安裝 mstest 工具
+
+```
+dotnet tool install -g dotnet-mstest
+```
