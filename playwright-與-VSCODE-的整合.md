@@ -40,3 +40,9 @@ dotnet build
 ```
 playwright install
 ```
+
+* ** playwright codegen 錄製腳本**
+
+```
+playwright codegen
+```
