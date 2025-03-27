@@ -57,3 +57,9 @@ code .
 * 把錄製腳本放入 Test1.cs，和加入驗證所需代碼  
 
   [Test1.cs](https://github.com/daniel-qa/Playwright/blob/main/code/Test1.cs)
+
+* 執行測試案例
+
+```
+dotnet test
+```
