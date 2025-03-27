@@ -8,8 +8,17 @@
 dotnet tool install --global Microsoft.Playwright.CLI
 ```
 
+
 * 再建立一個 autotest 資料夾
 
 ```
 md autotest
+
+cd autotest
+```
+
+* ** 建立單元測試的專案**
+
+```
+donet new mstest
 ```
