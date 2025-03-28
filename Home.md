@@ -6,8 +6,6 @@
 
 [官網: playwright.tw](https://playwright.tw)
 
-手動模式
-
 測試框架
 
 VSCODE 開發
