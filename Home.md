@@ -6,9 +6,7 @@
 
 [官網: playwright.tw](https://playwright.tw)
 
-測試框架
-
-VSCODE 開發
+VSCODE 開發  ( MSTest)
 
 結合 OpenAI
 
