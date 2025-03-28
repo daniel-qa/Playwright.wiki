@@ -10,6 +10,11 @@ VSCODE 開發  ( MSTest)
 
 結合 OpenAI
 
+
+[playwright 與 VSCODE 的整合](https://github.com/daniel-qa/Playwright/wiki/playwright-%E8%88%87-VSCODE-%E7%9A%84%E6%95%B4%E5%90%88)
+
+
+***
 ## **用 VSCODE 開發 Playwright**
 
 * [範例1](https://github.com/daniel-qa/Playwright/blob/main/code/Test1.cs)
