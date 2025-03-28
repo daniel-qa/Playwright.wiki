@@ -1,6 +1,8 @@
 # Playwright
 
-[ 暗暗執行緒 ](https://blog.darkthread.net/blog/playwright-notes/)
+
+[網頁操作及自動測試程式開發利器 - Playwright for .NET 筆記](https://blog.darkthread.net/blog/playwright-notes/)
+
 [官網: playwright.tw](https://playwright.tw)
 
 手動模式
