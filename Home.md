@@ -1,5 +1,6 @@
 # Playwright
 
+[ 暗暗執行緒 ](https://blog.darkthread.net/blog/playwright-notes/)
 [官網: playwright.tw](https://playwright.tw)
 
 手動模式
