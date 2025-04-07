@@ -24,6 +24,15 @@ npx playwright test --headed --workers=1
 npx playwright test --project=chromium
 ```
 
+Playwright 會在三種不同的瀏覽器環境中運行相同的測試，以確保你的應用程式在各主流瀏覽器中都能正常工作。 
+
+Chromium (Google Chrome 的開源版本) 
+
+Firefox 
+
+WebKit (Safari 使用的引擎)
+   
+
 ## 2 特定測試檔案
 
 如果你只想運行某個特定的測試檔案並看到執行畫面，可以在命令後指定檔案名稱，例如：
