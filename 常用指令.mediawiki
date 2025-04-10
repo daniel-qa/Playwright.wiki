@@ -1,5 +1,13 @@
 # 常用指令
 
+
+* 暫停5秒鐘讓你查看頁面
+
+```
+        await Page.WaitForTimeoutAsync(5000); // 暫停5秒
+```
+***
+
 * 初始化 playwright 專案
 
 ```
