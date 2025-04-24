@@ -23,8 +23,6 @@ VSCODE 開發  ( MSTest)
 
 * [用 VSCode 開發 Playwright](https://github.com/daniel-qa/Playwright/wiki/%E7%94%A8-VSCode-%E9%96%8B%E7%99%BC-Playwright)
 
-***
 
-* [playwright 說明](https://github.com/daniel-qa/Playwright/wiki/Playwright_%E8%AA%AA%E6%98%8E)
 
 
