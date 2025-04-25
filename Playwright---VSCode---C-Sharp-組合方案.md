@@ -55,6 +55,19 @@ Passed!  - Failed: 0, Passed: 1, Skipped: 0
 
 ## STEP 2：加入 Playwright 套件到 MSTest 專案（C#）
 
+* 1. 安裝 Playwright for .NET 套件
+
+在你的專案資料夾（PlaywrightTestDemo）中，執行以下指令：
+
+```
+dotnet add package Microsoft.Playwright
+```
+
+成功後會在 .csproj 裡看到：
+
+```
+<PackageReference Include="Microsoft.Playwright" Version="X.X.X" />
+```
 
 ***
 
