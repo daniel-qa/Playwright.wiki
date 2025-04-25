@@ -10,12 +10,12 @@
 加在一開始的地方
 
 ```
- using var playwright = await Playwright.CreateAsync();
-        var browser = await playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
-        {
-            Headless = false,
-            SlowMo = 50
-        });
+using var playwright = await Playwright.CreateAsync();
+var browser = await playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
+{
+	Headless = false,
+	SlowMo = 50
+});
 ```
 
 
