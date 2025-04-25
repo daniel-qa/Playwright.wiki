@@ -69,6 +69,16 @@ dotnet add package Microsoft.Playwright
 <PackageReference Include="Microsoft.Playwright" Version="X.X.X" />
 ```
 
+其實應該會有這些
+
+```
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="Microsoft.Playwright" Version="1.51.0" />
+    <PackageReference Include="MSTest" Version="3.6.4" />
+  </ItemGroup>
+```
+
 ***
 
 C#： 強型別的特性使得 C# 程式碼更易於理解和維護，編譯時的類型檢查可以減少很多潛在的錯誤。這對於需要長期穩定運行的 Jenkins 監控系統來說是一個重要的優勢。
