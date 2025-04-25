@@ -39,6 +39,20 @@ PlaywrightTestDemo/
 ├── UnitTest1.cs
 ```
 
+* 編譯與執行 MSTest 測試
+
+試著先跑一下 MSTest：
+
+```
+dotnet test
+```
+
+你會看到類似：
+
+```
+Passed!  - Failed: 0, Passed: 1, Skipped: 0
+```
+
 ***
 
 C#： 強型別的特性使得 C# 程式碼更易於理解和維護，編譯時的類型檢查可以減少很多潛在的錯誤。這對於需要長期穩定運行的 Jenkins 監控系統來說是一個重要的優勢。
