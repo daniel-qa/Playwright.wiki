@@ -79,6 +79,19 @@ dotnet add package Microsoft.Playwright
   </ItemGroup>
 ```
 
+* 2 . 初始化 Playwright
+
+Playwright 有一個初始化動作（會下載瀏覽器引擎），執行一次即可：
+
+```
+playwright install
+```
+如果你是在 Windows 且 playwright 指令無法執行，可以加上前綴：
+
+```
+npx playwright install
+```
+
 ***
 
 C#： 強型別的特性使得 C# 程式碼更易於理解和維護，編譯時的類型檢查可以減少很多潛在的錯誤。這對於需要長期穩定運行的 Jenkins 監控系統來說是一個重要的優勢。
