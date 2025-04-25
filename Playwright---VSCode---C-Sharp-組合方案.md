@@ -92,6 +92,37 @@ playwright install
 npx playwright install
 ```
 
+* 3 
+
+建立簡單的 Playwright 測試
+
+打開 UnitTest1.cs，改成下面這段：
+
+```
+using Microsoft.Playwright;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System.Threading.Tasks;
+
+namespace PlaywrightTestDemo
+{
+    [TestClass]
+    public class UnitTest1
+    {
+        [TestMethod]
+        public async Task Test_GoogleSearch()
+        {
+            using var playwright = await Playwright.CreateAsync();
+            var browser = await playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions { Headless = true });
+            var page = await browser.NewPageAsync();
+            await page.GotoAsync("https://www.google.com");
+            await page.FillAsync("input[name='q']", "Playwright C#");
+            await page.PressAsync("input[name='q']", "Enter");
+            await page.WaitForTimeoutAsync(2000); // 簡單等待 2 秒
+            await browser.CloseAsync();
+        }
+    }
+}
+```
 ***
 
 C#： 強型別的特性使得 C# 程式碼更易於理解和維護，編譯時的類型檢查可以減少很多潛在的錯誤。這對於需要長期穩定運行的 Jenkins 監控系統來說是一個重要的優勢。
