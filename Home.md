@@ -1,5 +1,12 @@
 # Playwright
 
+
+### [Playwright + VSCode + C Sharp 組合方案](https://github.com/daniel-qa/Playwright/wiki/Playwright---VSCode---C-Sharp-%E7%B5%84%E5%90%88%E6%96%B9%E6%A1%88)
+
+
+
+***
+
 > 考慮簡單，易用，一致性，皆以 VSCODE C# 代碼為主
 
 [ 暗黑執行緒 - Playwright for .NET 筆記](https://blog.darkthread.net/blog/playwright-notes/)
