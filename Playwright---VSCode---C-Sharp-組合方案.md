@@ -14,7 +14,15 @@
 
 6 .查看 Test Report
 
+***
 
+## STEP 1 
+
+查看 目前安裝 .NET SDK 版本
+
+```
+dotnet --list-sdks
+```
 
 ***
 
