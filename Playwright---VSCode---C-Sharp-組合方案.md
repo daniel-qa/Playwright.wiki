@@ -1,5 +1,23 @@
 # Playwright + VSCode + C Sharp 組合方案
 
+* STEP
+
+1 . 基礎的 VSCode MSTest
+
+2 . 再加上 playwright 套件
+
+3 . 運行 playwright MSTest
+
+4 . GAI 轉換 Robot Framework 代碼 => C# 代碼
+
+5 . 測試 C# Playwright 的 MSTest 
+
+6 .查看 Test Report
+
+
+
+***
+
 C#： 強型別的特性使得 C# 程式碼更易於理解和維護，編譯時的類型檢查可以減少很多潛在的錯誤。這對於需要長期穩定運行的 Jenkins 監控系統來說是一個重要的優勢。
 
 考慮到 Jenkins 通常用於自動化和長期監控，C# 在穩定性和可維護性方面可能更具優勢，這得益於其強型別的特性。如果你的團隊熟悉 .NET 生態系統，並且你的應用程式也有 .NET 的背景，那麼 C# 會是一個穩健的選擇。
