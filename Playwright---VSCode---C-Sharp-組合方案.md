@@ -16,12 +16,27 @@
 
 ***
 
-## STEP 1 
+## STEP 1 .基礎的 VSCode MSTest
 
 查看 目前安裝 .NET SDK 版本
 
 ```
 dotnet --list-sdks
+```
+
+打開 VSCode 終端機，輸入以下指令建立測試專案：
+
+```
+dotnet new mstest -n PlaywrightTestDemo
+
+cd PlaywrightTestDemo
+```
+這會產生以下結構：
+
+```
+PlaywrightTestDemo/
+├── PlaywrightTestDemo.csproj
+├── UnitTest1.cs
 ```
 
 ***
