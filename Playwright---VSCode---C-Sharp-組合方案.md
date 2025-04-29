@@ -16,6 +16,11 @@
 
 ***
 
+```
+dotnet test
+```
+
+***
 ## STEP 1 .基礎的 VSCode MSTest
 
 查看 目前安裝 .NET SDK 版本
