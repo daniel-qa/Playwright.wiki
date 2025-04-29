@@ -19,7 +19,13 @@
 ```
 dotnet test
 ```
+```
+# 除錯(可下中斷點)
+dotnet test --no-build --filter Name~Test_GoogleSearch
 
+# 放在程式裡的中斷點
+System.Diagnostics.Debugger.Launch();
+```
 ***
 ## STEP 1 .基礎的 VSCode MSTest
 
