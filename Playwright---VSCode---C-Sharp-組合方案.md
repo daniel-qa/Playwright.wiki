@@ -137,22 +137,7 @@ namespace PlaywrightTestDemo
 
 * [P.V.C 組合方案的優點](https://github.com/daniel-qa/Playwright/wiki/P.V.C-%E7%B5%84%E5%90%88%E6%96%B9%E6%A1%88%E7%9A%84%E5%84%AA%E9%BB%9E)
 
-* Debug
-
-```
-用 dotnet test 純執行報告產出： 適合 CI/CD，但不能中斷。
-```
-如果你在 VS Code 裡用 dotnet test 但想中斷，就可以這樣搭配：
-
-```
-dotnet test --no-build --filter Name~Test_GoogleSearch
-```
-並在測試裡加上：
-
-```
-System.Diagnostics.Debugger.Launch();
-```
-然後手動選擇「Visual Studio 附加」，你就能像高手一樣中斷執行了
-
-
 * [P.V.C 的 launch.json 檔](https://github.com/daniel-qa/Playwright/wiki/P.V.C-%E7%9A%84-launch.json-%E6%AA%94)
+
+* [dotnet test 設定中斷點](https://github.com/daniel-qa/Playwright/wiki/dotnet-test-%E8%A8%AD%E5%AE%9A%E4%B8%AD%E6%96%B7%E9%BB%9E)
+
