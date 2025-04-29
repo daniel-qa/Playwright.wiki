@@ -131,3 +131,8 @@ namespace PlaywrightTestDemo
 
 * [P.V.C 組合方案的優點](https://github.com/daniel-qa/Playwright/wiki/P.V.C-%E7%B5%84%E5%90%88%E6%96%B9%E6%A1%88%E7%9A%84%E5%84%AA%E9%BB%9E)
 
+* Debug
+
+```
+用 dotnet test 純執行報告產出： 適合 CI/CD，但不能中斷。
+```
