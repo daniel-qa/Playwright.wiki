@@ -1,7 +1,7 @@
 # P.V.C 的 launch.json 檔
 
 
-* .vscode/launch.json
+* **.vscode/launch.json**
 
 ```
 {
