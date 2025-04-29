@@ -153,3 +153,6 @@ dotnet test --no-build --filter Name~Test_GoogleSearch
 System.Diagnostics.Debugger.Launch();
 ```
 然後手動選擇「Visual Studio 附加」，你就能像高手一樣中斷執行了
+
+
+* [P.V.C 的 launch.json 檔](https://github.com/daniel-qa/Playwright/wiki/P.V.C-%E7%9A%84-launch.json-%E6%AA%94)
